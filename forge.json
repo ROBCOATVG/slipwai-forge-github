@@ -16,6 +16,6 @@
     "dialect": "actions",
     "directory": ".github/workflows"
   },
-  "capabilities": [],
+  "capabilities": ["dispatch", "environments", "failed-log", "secrets", "variables"],
   "tags": ["forge", "github", "actions"]
 }
