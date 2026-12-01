@@ -1,0 +1,10 @@
+{
+  "routes": {},
+  "tools": {
+    "gh": [
+      {"args": ["repo", "view", "slipwai/conformance"], "stdout": "{\"name\": \"conformance\"}\n"},
+      {"args": ["run", "list", "--branch", "main", "--limit", "5", "--json", "status,conclusion,headSha,workflowName,url"],
+       "stdout": "[{\"status\": \"completed\", \"conclusion\": \"success\", \"headSha\": \"0123456789abcdef0123456789abcdef01234567\", \"workflowName\": \"verify\", \"url\": \"https://github.com/slipwai/conformance/actions/runs/2\"}, {\"status\": \"completed\", \"conclusion\": \"failure\", \"headSha\": \"89abcdef0123456789abcdef0123456789abcdef\", \"workflowName\": \"verify\", \"url\": \"https://github.com/slipwai/conformance/actions/runs/1\"}]\n"}
+    ]
+  }
+}

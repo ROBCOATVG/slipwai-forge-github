@@ -1,0 +1,21 @@
+{
+  "name": "github",
+  "label": "GitHub — repositories, pull requests and Actions on github.com or GitHub Enterprise Server",
+  "description": "GitHub as a slipwai forge: a project's repository and its Actions CI, reached through the gh command line.",
+  "kind": "forge",
+  "core": ">=9.1,<10",
+  "hosts": ["github.com"],
+  "credential": {
+    "kind": "cli",
+    "tool": "gh",
+    "check": ["gh", "auth", "status"],
+    "sign_in": "gh auth login"
+  },
+  "identity": "oidc",
+  "ci": {
+    "dialect": "actions",
+    "directory": ".github/workflows"
+  },
+  "capabilities": [],
+  "tags": ["forge", "github", "actions"]
+}
