@@ -36,11 +36,11 @@ class ForgeTest(unittest.TestCase):
         self.work.mkdir()
         self.calls.write_text("[]", encoding="utf-8")
         self.fed.write_text("[]", encoding="utf-8")
-        self.answers: dict[str, dict] = {}
+        self.answers: dict[str, Any] = {}
         self.env = {**os.environ, "PATH": f"{self.bin}{os.pathsep}{os.environ.get('PATH', '')}"}
         self.gh()
 
-    def gh(self, **answers: dict) -> None:
+    def gh(self, **answers: Any) -> None:
         """A `gh` answering each call as told, and recording every argv and what it was given on stdin.
 
         A call is keyed by its first two words (`repo_view`, `secret_set`), or for `gh api` by
